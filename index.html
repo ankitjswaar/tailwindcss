@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+    <title>Tailwind</title>
+</head>
+<body>
+    
+    <!-- NAVBAR -->
+    <nav class= "p-3 flex bg-white items-center justify-between">
+         <a href="#" id="brand" class="flex items-center gap-2">
+            <img class="object-cover max-h-12 max-w-12" src="./assets/logo.png" alt="logo">
+            <span class="text-lg font-medium font-display" >devEdge</span>
+         </a>
+         <div id="nav-menu" class=" hidden lg:flex gap-12">
+            <a href="#" class="font-medium hover:text-primary">Pricing</a>
+            <a href="#" class="font-medium hover:text-primary">Courses </a>
+            <a href="#" class="font-medium hover:text-primary">Projects </a>
+            <a href="#" class="font-medium hover:text-primary">Testimonials </a>
+            <a href="#" class="font-medium hover:text-primary">Login</a>
+         </div>
+         <button class="cursor-pointer hidden lg:flex gap-2 items-center border-1 border-gray-400 px-6 py-1.5 rounded-lg hover:border-gray-600">
+            <i class="fa-solid fa-atom"></i>
+            Start Learning
+            <i class="fa-solid fa-arrow-right"></i>
+         </button>
+         <button class="cursor-pointer p-2  lg:hidden" onclick="handelMenu()">
+            <i class="  text-gray-600 fa-solid fa-bars"></i>
+         </button>
+
+         <div id="nav-dialog" class="hidden fixed z-10 md:hidden bg-white inset-0 p-3">
+            <div id="nav-bar" class="flex justify-between ">
+                <a href="#" id="brand" class="flex items-center gap-2">
+                    <img class="object-cover max-h-12 max-w-12" src="./assets/logo.png" alt="logo">
+                    <span class="text-lg font-medium font-display" >devEdge</span>
+                 </a>
+                 <button class="cursor-pointer p-2  md:hidden" onclick="handelMenu()">
+                    <i class="text-gray-600 fa-solid fa-xmark"></i>
+                 </button>
+            </div>
+            <div class="mt-6">
+               <a href="#" class="font-medium  m-3 p-3 hover:bg-gray-200 block rounded-lg">Pricing</a>
+               <a href="#" class="font-medium  m-3 p-3 hover:bg-gray-200 block rounded-lg">Courses </a>
+               <a href="#" class="font-medium  m-3 p-3 hover:bg-gray-200 block rounded-lg">Projects </a>
+               <a href="#" class="font-medium  m-3 p-3 hover:bg-gray-200 block rounded-lg">Testimonials </a>
+               <a href="#" class="font-medium  m-3 p-3 hover:bg-gray-200 block rounded-lg">Login</a>
+            </div>
+            <div >
+               <button class="cursor-pointer text-primary mt-6  w-full flex gap-2 items-center px-6 py-4 rounded-lg hover:bg-gray-200">
+                  <i class="fa-solid fa-atom"></i>
+                  Start Learning
+               </button>
+
+            </div>
+         </div>
+
+    </nav>
+
+    <!-- MAIN -->
+     <main>
+      <!-- Hero section -->
+       <div class="min-h-screen bg-gradient-to-b from-purple-50 via-orange-50 to-transparent" id="hero">
+         <div class=" max-w-4xl mx-auto px-6 pt-6 pb-15 flex flex-col sm:items-center sm:text-center sm:pt-12" id="hero-container">
+            <div id="version-text" class="flex items-center border border-yellow-300 bg-yellow-50 rounded-lg px-3 py-1 w-fit my-6 gap-2 shadow-md hover:shadow-lg hover:-translate-y-1 transition group">
+               <div class="w-2 h-2 bg-yellow-400 rounded-full border-yellow-600 border "></div>
+               <p class="font-display font-medium text-yellow-600">v1.0: <span class="text-yellow-800">Enhanced Learning Experience</span></p>
+               <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition duration-300 text-yellow-600"></i>
+            </div>
+            <div id="hero-feature" class="hidden sm:flex gap-8 my-6">
+               <div class="flex justify-center gap-2 items-center text-gray-500">
+                  <i class="fa-solid fa-code text-sm"></i>
+                  <p>Code Optimal</p>
+               </div>
+               <div class="flex justify-center gap-2 items-center text-gray-500">
+                  <i class="fa-solid fa-diagram-project text-sm"></i>
+                  <p>Project-Based Learning</p>
+               </div>
+               <div class="flex justify-center gap-2 items-center text-gray-500">
+                  <i class="fa-solid fa-shuffle text-sm"></i>
+                  <p>Learn Anywhere, Anytime</p>
+               </div>
+            </div>
+            <h4 class="text-4xl font-semibold leading-snug mt-4 sm:text-6xl sm:leading-normal">From Beginner to Pro in Web Development</h4>
+            <p class="text-xl mt-4 sm:text-2xl sm:mt-8 text-gray-800">Turn Your Ideas into Powerful, Real-World Web Projects with Practical, Hands-on Learning, Expert Guidance, and Industry-Ready Skills!</p>
+            <div id="button-container" class="mt-12 flex gap-4 flex-col sm:flex-row">
+               <button class="px-8 py-3 font-semibold rounded-lg text-white bg-primary border border-gray-400 shadow-sm hover:bg-white hover:text-primary transition duration-300 cursor-pointer">Enroll Now</button>
+               <button class="px-8 py-3 font-semibold rounded-lg text-black bg-white border border-gray-400 cursor-pointer hover:text-white hover:bg-black transition duration-300">Syllabus</button>
+            </div>
+         </div>
+         <div id="icon-container" class="flex flex-col gap-8">
+            <div id="icons" class="flex justify-center gap-3">
+               <img class="translate-y-2" src="/assets/icon-arrow.svg" alt="">
+               <span class="font-bold">WHAT WE ARE LEARNING</span>
+               <img class="translate-y-2 -scale-x-100" src="assets/icon-arrow.svg" alt="">
+            </div>
+            <div id="lines-group" class="flex flex-col gap-4">
+               <div id="line1" class="flex gap-4 w-screen -translate-x-48 transition-transform ease-linear">
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/bootstrap-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Bootstrap</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/css-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Css</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/docker-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Docker</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/express-js-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Express.Js</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/figma-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Figma</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/firebase-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Firebase</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/git-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Git</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/bootstrap-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Bootstrap</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/css-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Css</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/nextjs-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Next.Js</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/node-js-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Nodejs</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/react-js-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">React.Js</span>
+                  </div>
+                  <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                     <img class="w-12 h-12 md:w-16 md:h-16" src="assets/redux-icon.png" alt="">
+                     <span class="text-[12px] md:text-[16px] font-semibold">Redux</span>
+                  </div>
+               </div>       
+            <div id="line2" class="flex gap-4 w-screen -translate-x-36 transition-transform ease-linear">
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/github-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Github</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/graphql-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Graphql</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/html-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Html</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/javascript-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Javascript</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/mongodb-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">MongoDB</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/mysql-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Mysqk</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/netlify-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Netlify</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/tailwind-css-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Tailwindcss</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/typescript-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">TypeScript</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/Vercel-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Vercel</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/github-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Github</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/graphql-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Graphql</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/prisma-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Prisma</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/websocket-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Websocket</span>
+               </div>
+            </div>
+            <div id="line3" class="flex gap-4 w-screen -translate-x-48 transition-transform ease-linear md:hidden">
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/nextjs-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Next.Js</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/node-js-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Nodejs</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/react-js-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">React.Js</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/redux-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Redux</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/node-js-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Nodejs</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/prisma-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Prisma</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/websocket-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Websocket</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/html-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Html</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/graphql-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Graphql</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/github-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Github</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/Vercel-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Vercel</span>
+               </div>
+               <div class="flex flex-col min-w-24 min-h-24  items-center justify-center bg-white rounded-xl border border-gray-300 md:min-h-32 md:min-w-32">
+                  <img class="w-12 h-12 md:w-16 md:h-16" src="assets/nextjs-icon.png" alt="">
+                  <span class="text-[12px] md:text-[16px] font-semibold">Next.Js</span>
+               </div>
+               
+            </div>
+         </div>
+         </div>
+       </div>
+
+       <!-- Bento grid -->
+        <div id="bento-grid" class="container">
+         <h2 class="text-5xl sm:font-semibold mb-14">We Handle the Learning Journey</h2>
+         <div id="grid-container" class="flex flex-col gap-6" ></div>
+   
+
+        </div>
+
+   
+
+       <div class="h-[1000px]"></div>
+     </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

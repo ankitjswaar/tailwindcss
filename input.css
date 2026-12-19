@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+
+@theme{
+    /* --breakpoint-sm: 480px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 976px; */
+    --color-primary:#2249EC;
+    --color-ankit:#01ee91;
+    --font-display: "Poppins", "sans-serif";
+    --font-body: "Inter", "sans-serif";
+    --font-lora: "Lora", "serif";
+}
+
+@layer base {
+    body {
+        @apply font-body
+    }
+    h1,h2,h3{
+        @apply font-display text-gray-800 font-medium
+    }
+    h4 {
+        @apply font-lora text-gray-800 font-medium
+    }
+    .container{
+        @apply px-6 py-12 max-w-7xl mx-auto lg:px-8 lg:mt-32
+    }
+}
